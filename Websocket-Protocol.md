@@ -17,6 +17,8 @@ let request = //...
 ws.send(JSON.stringify(request))
 ```
 
+# Requests
+
 After establishing a connection, you must choose which mode to listen in before any events will be received.
 Do this by sending a JSON request on the websocket.
 
@@ -35,5 +37,15 @@ Once you have created your own team (see the REST API), or received credentials 
       teamId: "<TEAM_ID>", //id can be retrieved by using the "OBSERVE" mode and looking at team creation events
       password: "<TEAM_PASSWORD>" //you must get this from whoever created the team
    }
+}
+```
+
+The above 2 requests are the _only_ requests supported on a websocket. **After sending `AUTH` or `OBSERVE`, you must open a new websocket connection to change listening modes.**
+
+
+# Messages
+These are all the messages you can receive.
+```javascript
+{
 }
 ```
