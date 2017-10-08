@@ -46,7 +46,7 @@ The above 2 requests are the _only_ requests supported on a websocket. **After s
 # Messages
 These are all the messages you can receive.
 
-### Event
+### EVENT
 ```javascript
 {
    type: "EVENT",
@@ -58,7 +58,7 @@ These are all the messages you can receive.
 ```
 Events are generated from state changes in the game. All 
 
-### History
+### HISTORY
 ```javascript
 {
    type: "HISTORY",
