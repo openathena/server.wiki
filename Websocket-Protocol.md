@@ -45,7 +45,25 @@ The above 2 requests are the _only_ requests supported on a websocket. **After s
 
 # Messages
 These are all the messages you can receive.
+
 ```javascript
 {
+   type: "EVENT",
+   data: {/* ... */}  
 }
 ```
+Events are generated from state changes in the game. You will only receive events that are visible to you.
+
+### History
+```javascript
+{
+   type: "HISTORY",
+   data: [
+      {/* ... */}
+   ]
+}
+```
+`HISTORY` messages contain a list of messages that were generated before you started listening for events.
+You may receive multiple `HISTORY` messages immediately after you start listening on a websocket.
+The last `HISTORY` message received will contain an empty `data` array, this means you have received all past events and will no longer receive any new `HISTORY` messages. You are now receiving real-time messages.
+These messages are useful if you lose connection, or connect to the game after it starts. The events can be played back in the client to load all state about a current game.
