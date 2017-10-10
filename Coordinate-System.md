@@ -1,4 +1,4 @@
-![Coordinate System](../images/coordinate_system.png)
+![Coordinate System](images/coordinate_system.png)
 
 Athena uses an *Axial* coordinate system. Each tile is represented by 2 coordinates. The *X* coordinate (blue line above) and the *Y* coordinate (green line above).
 
