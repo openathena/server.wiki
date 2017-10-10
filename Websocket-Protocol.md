@@ -1,4 +1,4 @@
-A websocket connection is used to sent real-time events to the client, and is the _only_ way to receive events from the server.
+A websocket connection is used to send real-time events to the client, and is the _only_ way to receive events from the server.
 ```javascript
 var ws = new WebSocket("ws://<SERVER_ADDRESS>:43202");
 ```
