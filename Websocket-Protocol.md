@@ -29,7 +29,7 @@ You should first connect as an Observer, which lets you see public messages such
 }
 ```
 
-Once you have created your own team (see the REST API), or received credentials to another team, you may authenticate, which lets you see messages only visible to your team, as well as public messages
+Once you have created your own team (see the RPC API), or received credentials to another team, you may authenticate, which lets you see messages only visible to your team, as well as public messages
 ```javascript
 {
    type: "AUTH",
