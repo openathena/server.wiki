@@ -6,5 +6,5 @@ Basic auth is required for all actions unless otherwise stated.
 - password = team password (plaintext)
 
 
-# Actions
+# Requests
 ... coming soon :)
