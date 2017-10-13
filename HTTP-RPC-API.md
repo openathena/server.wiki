@@ -8,7 +8,7 @@ Basic auth is required for all requests unless otherwise stated.
 
 # Requests
 
-Requests are sent to `POST http://<hostname>/rpc`
+Requests are sent to `POST http://<hostname>:43201/rpc`
 
 ### CREATE_TEAM
 
