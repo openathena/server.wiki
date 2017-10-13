@@ -34,7 +34,7 @@ Once you have created your own team (see the RPC API), or received credentials t
 {
    type: "AUTH",
    data: {
-      teamId: "<TEAM_ID>", //id can be retrieved by using the "OBSERVE" mode and looking at team creation events
+      username: "<TEAM_ID>", //id can be retrieved by using the "OBSERVE" mode and looking at team creation events
       password: "<TEAM_PASSWORD>" //you must get this from whoever created the team
    }
 }
