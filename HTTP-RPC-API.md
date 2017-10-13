@@ -7,4 +7,21 @@ Basic auth is required for all requests unless otherwise stated.
 
 
 # Requests
-... coming soon :)
+
+Requests are sent to `POST http://<hostname>/rpc`
+
+### CREATE_TEAM
+
+```javascript
+//Request Example
+{
+   "name": "My Awesome Team",
+   "password": "superS3cretP@ssword"
+}
+
+//Response Example
+{
+   "teamId": "BnLBH3ZfV0sLtDYfxE7Fs9Wm"
+}
+```
+No authentication is required to send this request. Once the "game start" event has been sent, you will receive an error if you try to create a team.
