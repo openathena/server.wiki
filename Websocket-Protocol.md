@@ -57,7 +57,7 @@ These are all the messages you can receive.
    }  
 }
 ```
-Events are generated from state changes in the game. All 
+Events are generated from state changes in the game. All possible events are described later.
 
 ### HISTORY
 ```javascript
