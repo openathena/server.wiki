@@ -40,7 +40,8 @@ Once you have created your own team (see the RPC API), or received credentials t
 }
 ```
 
-The above 2 requests are the _only_ requests supported on a websocket. **After sending `AUTH` or `OBSERVE`, you must open a new websocket connection to change listening modes.**
+The above 2 requests are the _only_ requests supported on a websocket.
+You may change authentication at any time on a websocket.
 
 
 # Messages
