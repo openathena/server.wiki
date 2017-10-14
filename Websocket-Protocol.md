@@ -41,7 +41,7 @@ Once you have created your own team (see the RPC API), or received credentials t
 ```
 
 The above 2 requests are the _only_ requests supported on a websocket.
-You may change authentication at any time on a websocket.
+You may change authentication at any time.
 
 
 # Messages
