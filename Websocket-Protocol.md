@@ -72,6 +72,14 @@ You may receive multiple `HISTORY` messages immediately after you start listenin
 The last `HISTORY` message received will contain an empty `data` array, this means you have received all past events and will no longer receive any new `HISTORY` messages. You are now receiving real-time messages.
 These messages are useful if you lose connection, or connect to the game after it starts. The events can be played back in the client to load all state about a current game.
 
+### RESET
+```javascript
+{
+   type: "RESET"
+}
+```
+When a `RESET` message is received, clients should reset all game state. This currently happens when authentication is changed on a websocket, but more uses may be added in the future.
+
 # Events
 You will receive events for any state changes in the game that are visible to you.
 
