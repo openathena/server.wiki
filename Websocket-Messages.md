@@ -11,7 +11,7 @@ These are all the messages you can receive.
    }  
 }
 ```
-Events are generated from state changes in the game. All possible events are described later.
+Events are generated from state changes in the game. All possible events are described [here](https://github.com/openathena/server/wiki/Websocket-Events).
 
 ### HISTORY
 ```javascript
