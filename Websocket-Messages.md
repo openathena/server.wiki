@@ -33,4 +33,4 @@ These messages are useful if you lose connection, or connect to the game after i
    type: "RESET"
 }
 ```
-When a `RESET` message is received, clients should reset all game state. This currently happens when authentication is changed on a websocket, but more uses may be added in the future.
+When a `RESET` message is received, clients should reset all game state (except any saved credentials). This currently happens when authentication is changed on a websocket, but more uses may be added in the future.
