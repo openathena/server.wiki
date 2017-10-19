@@ -7,11 +7,14 @@ These are all the messages you can receive.
    type: "EVENT",
    data: {
       type: "<EVENT_TYPE>",
+      serverTime: 1234,
       data: {/* ... */} //This data field is optional and may not exist for some events (such as `GAME_STARTED`)
    }  
 }
 ```
 Events are generated from state changes in the game. All possible events are described [here](https://github.com/openathena/server/wiki/Websocket-Events).
+See [server time](https://github.com/openathena/server/wiki/Server-Time) for more information on the timestamp included here.
+
 
 ### HISTORY
 ```javascript
