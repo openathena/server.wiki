@@ -47,7 +47,7 @@ No authentication is required to send this request. Once the "game start" event 
 //Response Example
 // 200 OK
 {
-   "moveCooldown": 5123
+   "moveCooldown": 15123
 }
 ```
 You must have access to the team that owns this sub to move it. The submarine must move exactly 1 tile in any direction. After successfully moving, it cannot move again until after the `moveCooldown` returned (10 seconds).
