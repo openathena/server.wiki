@@ -30,7 +30,8 @@ You will receive _at least_ one `TILE_UPDATED` event for every tile in the game 
    y: 0,
    submarine_id: "FXK1ybD0OMleEhcT7sszNHNZ", //unique id for this submarine
    team_id: "7VRxTSqOoQXQ5wNJ8u5Lei2R", //id of the team that owns this submarine
-   move_cooldown: 0 //server timestamp indicating when a move cooldown ends, allowing you to move again
+   move_cooldown: 0, //server timestamp indicating when a move cooldown ends, allowing you to move again
+   health: 3 //health of the submarine. It starts at 3 and once it reaches 0 the sub is destroyed
 }
 ```
 You will receive this event each time any property of a submarine changes, or if the submarine was just created.
