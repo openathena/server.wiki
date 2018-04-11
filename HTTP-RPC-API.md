@@ -35,7 +35,7 @@ No authentication is required to send this request. Once the "game start" event 
 ```javascript
 //Request Example
 {
-   "type": "CREATE_TEAM",
+   "type": "MOVE_SUBMARINE",
    "data": {
       "submarineId": "FXK1ybD0OMleEhcT7sszNHNZ",
       "x": -1,
